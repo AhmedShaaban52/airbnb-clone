@@ -13,7 +13,7 @@ export default async function ListingPage({ listingId }: ListingPageProps) {
 
   if (!listing) return null;
 
-
+ 
   return (
     <div className="max-w-6xl mx-auto">
       {/* header section */}
@@ -60,26 +60,26 @@ export default async function ListingPage({ listingId }: ListingPageProps) {
                 Hosted by {listing.user.name}
               </h2>
 
-              <div className="flex items-center flex-wrap gap-3 text-sm text-neutral-600">
-                <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
-                  <LuUsers size={16} className="text-neutral-500" />
-                  <span className="font-medium text-neutral-800">
-                    {listing.guestCount} guests
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
-                  <LuBedDouble size={16} className="text-neutral-500" />
-                  <span className="font-medium text-neutral-800">
-                    {listing.roomCount} rooms
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
-                  <LuBath size={16} className="text-neutral-500" />
-                  <span className="font-medium text-neutral-800">
-                    {listing.bathroomCount} bath
-                  </span>
-                </div>
+             <div className="flex items-center flex-wrap gap-3 text-sm text-neutral-600">
+              <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
+                <LuUsers size={16} className="text-neutral-500"/>
+                <span className="font-medium text-neutral-800">
+                  {listing.guestCount} guests
+                </span>
               </div>
+              <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
+                <LuBedDouble size={16} className="text-neutral-500"/>
+                <span className="font-medium text-neutral-800">
+                  {listing.roomCount} rooms
+                </span>
+              </div>
+              <div className="flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5">
+                <LuBath size={16} className="text-neutral-500"/>
+                <span className="font-medium text-neutral-800">
+                  {listing.bathroomCount} bath
+                </span>
+              </div>
+             </div>
             </div>
           </div>
 

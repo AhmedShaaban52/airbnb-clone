@@ -17,9 +17,9 @@ interface BookingCardProps {
   pricePerNight: number;
   listingId: string;
   hostId: string;
-  reservations: {
-    startDate: string,
-    endDate: string
+  reservations:{
+    startDate:string,
+    endDate:string
   }[]
 }
 
@@ -53,9 +53,9 @@ export default function BookingCard({
 
   const disabledDates = reservations.flatMap((reservation) =>
     eachDayOfInterval({
-      start: new Date(reservation.startDate),
-      end: new Date(reservation.endDate)
-    })
+      start:new Date(reservation.startDate),
+      end:new Date(reservation.endDate)
+    }) 
   )
 
   const onReserve = async () => {

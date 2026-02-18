@@ -89,9 +89,9 @@ export async function GET(req: Request) {
             }
           : {}),
       },
-      orderBy: {
-        createdAt: "desc",
-      },
+      orderBy:{
+        createdAt:"desc"
+      }
     });
 
     return NextResponse.json(listings);

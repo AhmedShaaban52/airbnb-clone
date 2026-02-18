@@ -7,7 +7,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;
   loading?: boolean;
   icon?: React.ReactNode;
-  rounded?: boolean;
+  rounded?: boolean; //control full border-radius
 }
 
 export default function Button({
@@ -23,7 +23,7 @@ export default function Button({
   const isDisabled = disabled || loading;
   return (
     <button
-      disabled={isDisabled}
+      disabled={disabled}
       {...props}
       className={clsx(
         `
@@ -43,10 +43,10 @@ export default function Button({
         `,
         rounded ? "rounded-full" : "rounded-lg",
         variant === "primary" &&
-        "bg-gradient-to-r from-rose-500 to-pink-500 text-white hover:from-rose-600 hover:to-pink-600 active:scale-[0.98]",
+          "bg-linear-to-r from-rose-500 to-pink-500 text-white hover:from-rose-600 hover:to-pink-600 active:scale-[0.98]",
 
         variant === "outline" &&
-        "border border-gray-300 text-gray-800 bg-white hover:bg-gray-100",
+          "border border-gray-300 text-gray-800 bg-white hover:bg-gray-100",
 
         isDisabled && "opacity-70 cursor-not-allowed",
 
